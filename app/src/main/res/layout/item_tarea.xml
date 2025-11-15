@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="#FFFFFF"
+    android:elevation="4dp">
+
+    <TextView
+        android:id="@+id/tvItemId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID: [ID]"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:textColor="#9C27B0"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tvItemTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Título de la Tarea Importante"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginStart="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvItemId"
+        app:layout_constraintEnd_toStartOf="@+id/btnCambiarEstado"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/tvItemDetalle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="[Fecha] en [Lugar]"
+        android:textSize="14sp"
+        android:textColor="#757575"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnCambiarEstado"/>
+
+    <Button
+        android:id="@+id/btnVerDescripcion"
+        android:layout_width="121dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="76dp"
+        android:layout_marginTop="4dp"
+        android:backgroundTint="#8BC34A"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:text="VER DESCRIPCIÓN"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemDetalle" />
+
+    <TextView
+        android:id="@+id/tvItemEstado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Estado: Pendiente"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        android:textColor="#3F51B5"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/btnVerDescripcion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnCambiarEstado"/>
+
+    <Button
+        android:id="@+id/btnCambiarEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CAMBIAR ESTADO"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:backgroundTint="#00BCD4"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
